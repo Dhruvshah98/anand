@@ -78,6 +78,7 @@
   --br24: clamp(14px, 1.25vw, 24px);
   --br20: clamp(14px, 1.04vw, 20px);
 }
+
 /*------------------------------------------------------------------
 [TABLE OF CONTENTS]
 
@@ -102,6 +103,7 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC0C4E.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Outfit';
   font-style: normal;
@@ -109,6 +111,7 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bC1C4E.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Outfit';
   font-style: normal;
@@ -116,6 +119,7 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4W61C4E.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Outfit';
   font-style: normal;
@@ -123,6 +127,7 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1C4E.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Outfit';
   font-style: normal;
@@ -130,6 +135,7 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4QK1C4E.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Outfit';
   font-style: normal;
@@ -137,6 +143,7 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4e6yC4E.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Outfit';
   font-style: normal;
@@ -144,6 +151,7 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4deyC4E.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Outfit';
   font-style: normal;
@@ -151,6 +159,7 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4bCyC4E.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Outfit';
   font-style: normal;
@@ -158,12 +167,14 @@
   font-display: swap;
   src: url(https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4ZmyC4E.ttf) format('truetype');
 }
+
 html,
 body {
   font-family: 'Outfit', sans-serif;
   font-weight: 400;
   line-height: 1.5;
 }
+
 /*==========================================================================
 => Color
 ==========================================================================*/
@@ -183,6 +194,7 @@ body {
   --button-line: #30223B;
   /* button end */
 }
+
 /*==========================================================================
 => Common
 ==========================================================================*/
@@ -192,10 +204,12 @@ input::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
+
 /* Firefox */
 input[type=number] {
   -moz-appearance: textfield;
 }
+
 /*==========================================================================
 => Fonts
 ==========================================================================*/
@@ -203,6 +217,7 @@ input[type=number] {
   font-weight: normal;
   margin-bottom: 0;
 }
+
 @font-face {
   font-family: 'icomoon';
   src: url('../fonts/icomoon.eot?ay2qbl');
@@ -211,6 +226,7 @@ input[type=number] {
   font-style: normal;
   font-display: block;
 }
+
 [class^="icon-"],
 [class*=" icon-"] {
   /* use !important to prevent issues with browser extensions that change fonts */
@@ -225,9 +241,11 @@ input[type=number] {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
 .icon-logout:before {
   content: "\e944";
 }
+
 /*==========================================================================
 => Custom Grid
 ==========================================================================*/
@@ -238,3120 +256,4002 @@ input[type=number] {
   margin-right: -15px;
   flex-wrap: wrap;
 }
+
 .f-col {
   padding: 0 15px;
 }
+
 /* flex col */
 .f-10 .f-col {
   width: 10%;
 }
+
 .f-9 .f-col {
   width: 11.11111111%;
 }
+
 .f-8 .f-col {
   width: 12.5%;
 }
+
 .f-7 .f-col {
   width: 14.28571429%;
 }
+
 .f-6 .f-col {
   width: 16.66666667%;
 }
+
 .f-5 .f-col {
   width: 20%;
 }
+
 .f-4 .f-col {
   width: 25%;
 }
+
 .f-3 .f-col {
   width: 33.33333333%;
 }
+
 .f-2 .f-col {
   width: 50%;
 }
+
 .f-1 .f-col {
   width: 100%;
 }
+
 /* flex col end */
 /* Grid */
 .g-10 {
   grid-template-columns: repeat(10, 1fr);
 }
+
 .g-9 {
   grid-template-columns: repeat(9, 1fr);
 }
+
 .g-8 {
   grid-template-columns: repeat(8, 1fr);
 }
+
 .g-7 {
   grid-template-columns: repeat(7, 1fr);
 }
+
 .g-6 {
   grid-template-columns: repeat(6, 1fr);
 }
+
 .g-5 {
   grid-template-columns: repeat(5, 1fr);
 }
+
 .g-4 {
   grid-template-columns: repeat(4, 1fr);
 }
+
 .g-3 {
   grid-template-columns: repeat(3, 1fr);
 }
+
 .g-2 {
   grid-template-columns: repeat(2, 1fr);
 }
+
 .g-1 {
   grid-template-columns: repeat(1, 1fr);
 }
+
 /* Grid */
 .gp-70 {
   gap: 70px;
 }
+
 .gp-65 {
   gap: 65px;
 }
+
 .gp-60 {
   gap: 60px;
 }
+
 .gp-55 {
   gap: 55px;
 }
+
 .gp-50 {
   gap: 50px;
 }
+
 .gp-45 {
   gap: 45px;
 }
+
 .gp-40 {
   gap: 40px;
 }
+
 .gp-35 {
   gap: 35px;
 }
+
 .gp-30 {
   gap: 30px;
 }
+
 .gp-25 {
   gap: 25px;
 }
+
 .gp-20 {
   gap: 20px;
 }
+
 .gp-15 {
   gap: 15px;
 }
+
 .gp-10 {
   gap: 10px;
 }
+
 .gp-5 {
   gap: 5px;
 }
+
 .gp-0 {
   gap: 0px;
 }
+
 /* Width */
 .w100 {
   width: 100%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w95 {
   width: 95%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w90 {
   width: 90%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w85 {
   width: 85%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w80 {
   width: 80%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w75 {
   width: 75%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w70 {
   width: 70%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w65 {
   width: 65%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w60 {
   width: 60%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w55 {
   width: 55%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w50 {
   width: 50%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w45 {
   width: 45%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w40 {
   width: 40%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w35 {
   width: 35%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w30 {
   width: 30%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w25 {
   width: 25%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w20 {
   width: 20%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w15 {
   width: 15%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w10 {
   width: 10%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w5 {
   width: 5%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w33 {
   width: 33%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 .w16 {
   width: 16.666666%;
   padding-left: 15px;
   padding-right: 15px;
 }
+
 /* Margin */
 .mb-100 {
   margin-bottom: 100px;
 }
+
 .mb-95 {
   margin-bottom: 95px;
 }
+
 .mb-90 {
   margin-bottom: 90px;
 }
+
 .mb-85 {
   margin-bottom: 85px;
 }
+
 .mb-80 {
   margin-bottom: 80px;
 }
+
 .mb-75 {
   margin-bottom: 75px;
 }
+
 .mb-70 {
   margin-bottom: 70px;
 }
+
 .mb-65 {
   margin-bottom: 65px;
 }
+
 .mb-60 {
   margin-bottom: 60px;
 }
+
 .mb-55 {
   margin-bottom: 55px;
 }
+
 .mb-50 {
   margin-bottom: 50px;
 }
+
 .mb-45 {
   margin-bottom: 45px;
 }
+
 .mb-40 {
   margin-bottom: 40px;
 }
+
 .mb-35 {
   margin-bottom: 35px;
 }
+
 .mb-30 {
   margin-bottom: 30px;
 }
+
 .mb-25 {
   margin-bottom: 25px;
 }
+
 .mb-20 {
   margin-bottom: 20px;
 }
+
 .mb-15 {
   margin-bottom: 15px;
 }
+
 .mb-10 {
   margin-bottom: 10px;
 }
+
 .mb-5 {
   margin-bottom: 5px;
 }
+
 .mb-0 {
   margin-bottom: 0px;
 }
+
 .comm-grid {
   display: grid;
   width: 100%;
 }
+
 @media all and (max-width: 1440px) {
   .f-1440-10 .f-col {
     width: 10%;
   }
+
   .f-1440-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-1440-8 .f-col {
     width: 12.5%;
   }
+
   .f-1440-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-1440-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-1440-5 .f-col {
     width: 20%;
   }
+
   .f-1440-4 .f-col {
     width: 25%;
   }
+
   .f-1440-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-1440-2 .f-col {
     width: 50%;
   }
+
   .f-1440-1 .f-col {
     width: 100%;
   }
+
   .g-1440-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-1440-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-1440-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-1440-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-1440-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-1440-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-1440-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-1440-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-1440-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-1440-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-1440-70 {
     gap: 70px;
   }
+
   .gp-1440-65 {
     gap: 65px;
   }
+
   .gp-1440-60 {
     gap: 60px;
   }
+
   .gp-1440-55 {
     gap: 55px;
   }
+
   .gp-1440-50 {
     gap: 50px;
   }
+
   .gp-1440-45 {
     gap: 45px;
   }
+
   .gp-1440-40 {
     gap: 40px;
   }
+
   .gp-1440-35 {
     gap: 35px;
   }
+
   .gp-1440-30 {
     gap: 30px;
   }
+
   .gp-1440-25 {
     gap: 25px;
   }
+
   .gp-1440-20 {
     gap: 20px;
   }
+
   .gp-1440-15 {
     gap: 15px;
   }
+
   .gp-1440-10 {
     gap: 10px;
   }
+
   .gp-1440-5 {
     gap: 5px;
   }
+
   .gp-1440-0 {
     gap: 0px;
   }
+
   .w-1440-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1440-33 {
     width: 33%;
   }
+
   .w-1440-16 {
     width: 16.666666%;
   }
+
   .mb-1440-100 {
     margin-bottom: 100px;
   }
+
   .mb-1440-95 {
     margin-bottom: 95px;
   }
+
   .mb-1440-90 {
     margin-bottom: 90px;
   }
+
   .mb-1440-85 {
     margin-bottom: 85px;
   }
+
   .mb-1440-80 {
     margin-bottom: 80px;
   }
+
   .mb-1440-75 {
     margin-bottom: 75px;
   }
+
   .mb-1440-70 {
     margin-bottom: 70px;
   }
+
   .mb-1440-65 {
     margin-bottom: 65px;
   }
+
   .mb-1440-60 {
     margin-bottom: 60px;
   }
+
   .mb-1440-55 {
     margin-bottom: 55px;
   }
+
   .mb-1440-50 {
     margin-bottom: 50px;
   }
+
   .mb-1440-45 {
     margin-bottom: 45px;
   }
+
   .mb-1440-40 {
     margin-bottom: 40px;
   }
+
   .mb-1440-35 {
     margin-bottom: 35px;
   }
+
   .mb-1440-30 {
     margin-bottom: 30px;
   }
+
   .mb-1440-25 {
     margin-bottom: 25px;
   }
+
   .mb-1440-20 {
     margin-bottom: 20px;
   }
+
   .mb-1440-15 {
     margin-bottom: 15px;
   }
+
   .mb-1440-10 {
     margin-bottom: 10px;
   }
+
   .mb-1440-5 {
     margin-bottom: 5px;
   }
+
   .mb-1440-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 1366px) {
   .f-1366-10 .f-col {
     width: 10%;
   }
+
   .f-1366-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-1366-8 .f-col {
     width: 12.5%;
   }
+
   .f-1366-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-1366-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-1366-5 .f-col {
     width: 20%;
   }
+
   .f-1366-4 .f-col {
     width: 25%;
   }
+
   .f-1366-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-1366-2 .f-col {
     width: 50%;
   }
+
   .f-1366-1 .f-col {
     width: 100%;
   }
+
   .g-1366-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-1366-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-1366-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-1366-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-1366-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-1366-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-1366-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-1366-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-1366-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-1366-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-1366-70 {
     gap: 70px;
   }
+
   .gp-1366-65 {
     gap: 65px;
   }
+
   .gp-1366-60 {
     gap: 60px;
   }
+
   .gp-1366-55 {
     gap: 55px;
   }
+
   .gp-1366-50 {
     gap: 50px;
   }
+
   .gp-1366-45 {
     gap: 45px;
   }
+
   .gp-1366-40 {
     gap: 40px;
   }
+
   .gp-1366-35 {
     gap: 35px;
   }
+
   .gp-1366-30 {
     gap: 30px;
   }
+
   .gp-1366-25 {
     gap: 25px;
   }
+
   .gp-1366-20 {
     gap: 20px;
   }
+
   .gp-1366-15 {
     gap: 15px;
   }
+
   .gp-1366-10 {
     gap: 10px;
   }
+
   .gp-1366-5 {
     gap: 5px;
   }
+
   .gp-1366-0 {
     gap: 0px;
   }
+
   .w-1366-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1366-33 {
     width: 33%;
   }
+
   .w-1366-16 {
     width: 16.666666%;
   }
+
   .mb-1366-100 {
     margin-bottom: 100px;
   }
+
   .mb-1366-95 {
     margin-bottom: 95px;
   }
+
   .mb-1366-90 {
     margin-bottom: 90px;
   }
+
   .mb-1366-85 {
     margin-bottom: 85px;
   }
+
   .mb-1366-80 {
     margin-bottom: 80px;
   }
+
   .mb-1366-75 {
     margin-bottom: 75px;
   }
+
   .mb-1366-70 {
     margin-bottom: 70px;
   }
+
   .mb-1366-65 {
     margin-bottom: 65px;
   }
+
   .mb-1366-60 {
     margin-bottom: 60px;
   }
+
   .mb-1366-55 {
     margin-bottom: 55px;
   }
+
   .mb-1366-50 {
     margin-bottom: 50px;
   }
+
   .mb-1366-45 {
     margin-bottom: 45px;
   }
+
   .mb-1366-40 {
     margin-bottom: 40px;
   }
+
   .mb-1366-35 {
     margin-bottom: 35px;
   }
+
   .mb-1366-30 {
     margin-bottom: 30px;
   }
+
   .mb-1366-25 {
     margin-bottom: 25px;
   }
+
   .mb-1366-20 {
     margin-bottom: 20px;
   }
+
   .mb-1366-15 {
     margin-bottom: 15px;
   }
+
   .mb-1366-10 {
     margin-bottom: 10px;
   }
+
   .mb-1366-5 {
     margin-bottom: 5px;
   }
+
   .mb-1366-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 1200px) {
   .f-1200-10 .f-col {
     width: 10%;
   }
+
   .f-1200-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-1200-8 .f-col {
     width: 12.5%;
   }
+
   .f-1200-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-1200-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-1200-5 .f-col {
     width: 20%;
   }
+
   .f-1200-4 .f-col {
     width: 25%;
   }
+
   .f-1200-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-1200-2 .f-col {
     width: 50%;
   }
+
   .f-1200-1 .f-col {
     width: 100%;
   }
+
   .w-1200-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1200-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .g-1200-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-1200-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-1200-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-1200-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-1200-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-1200-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-1200-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-1200-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-1200-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-1200-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-1200-70 {
     gap: 70px;
   }
+
   .gp-1200-65 {
     gap: 65px;
   }
+
   .gp-1200-60 {
     gap: 60px;
   }
+
   .gp-1200-55 {
     gap: 55px;
   }
+
   .gp-1200-50 {
     gap: 50px;
   }
+
   .gp-1200-45 {
     gap: 45px;
   }
+
   .gp-1200-40 {
     gap: 40px;
   }
+
   .gp-1200-35 {
     gap: 35px;
   }
+
   .gp-1200-30 {
     gap: 30px;
   }
+
   .gp-1200-25 {
     gap: 25px;
   }
+
   .gp-1200-20 {
     gap: 20px;
   }
+
   .gp-1200-15 {
     gap: 15px;
   }
+
   .gp-1200-10 {
     gap: 10px;
   }
+
   .gp-1200-5 {
     gap: 5px;
   }
+
   .gp-1200-0 {
     gap: 0px;
   }
+
   .w-1200-33 {
     width: 33%;
   }
+
   .w-1200-16 {
     width: 16.666666%;
   }
+
   .mb-1200-100 {
     margin-bottom: 100px;
   }
+
   .mb-1200-95 {
     margin-bottom: 95px;
   }
+
   .mb-1200-90 {
     margin-bottom: 90px;
   }
+
   .mb-1200-85 {
     margin-bottom: 85px;
   }
+
   .mb-1200-80 {
     margin-bottom: 80px;
   }
+
   .mb-1200-75 {
     margin-bottom: 75px;
   }
+
   .mb-1200-70 {
     margin-bottom: 70px;
   }
+
   .mb-1200-65 {
     margin-bottom: 65px;
   }
+
   .mb-1200-60 {
     margin-bottom: 60px;
   }
+
   .mb-1200-55 {
     margin-bottom: 55px;
   }
+
   .mb-1200-50 {
     margin-bottom: 50px;
   }
+
   .mb-1200-45 {
     margin-bottom: 45px;
   }
+
   .mb-1200-40 {
     margin-bottom: 40px;
   }
+
   .mb-1200-35 {
     margin-bottom: 35px;
   }
+
   .mb-1200-30 {
     margin-bottom: 30px;
   }
+
   .mb-1200-25 {
     margin-bottom: 25px;
   }
+
   .mb-1200-20 {
     margin-bottom: 20px;
   }
+
   .mb-1200-15 {
     margin-bottom: 15px;
   }
+
   .mb-1200-10 {
     margin-bottom: 10px;
   }
+
   .mb-1200-5 {
     margin-bottom: 5px;
   }
+
   .mb-1200-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 1024px) {
   .f-1024-10 .f-col {
     width: 10%;
   }
+
   .f-1024-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-1024-8 .f-col {
     width: 12.5%;
   }
+
   .f-1024-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-1024-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-1024-5 .f-col {
     width: 20%;
   }
+
   .f-1024-4 .f-col {
     width: 25%;
   }
+
   .f-1024-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-1024-2 .f-col {
     width: 50%;
   }
+
   .f-1024-1 .f-col {
     width: 100%;
   }
+
   .g-1024-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-1024-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-1024-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-1024-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-1024-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-1024-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-1024-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-1024-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-1024-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-1024-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-1024-70 {
     gap: 70px;
   }
+
   .gp-1024-65 {
     gap: 65px;
   }
+
   .gp-1024-60 {
     gap: 60px;
   }
+
   .gp-1024-55 {
     gap: 55px;
   }
+
   .gp-1024-50 {
     gap: 50px;
   }
+
   .gp-1024-45 {
     gap: 45px;
   }
+
   .gp-1024-40 {
     gap: 40px;
   }
+
   .gp-1024-35 {
     gap: 35px;
   }
+
   .gp-1024-30 {
     gap: 30px;
   }
+
   .gp-1024-25 {
     gap: 25px;
   }
+
   .gp-1024-20 {
     gap: 20px;
   }
+
   .gp-1024-15 {
     gap: 15px;
   }
+
   .gp-1024-10 {
     gap: 10px;
   }
+
   .gp-1024-5 {
     gap: 5px;
   }
+
   .gp-1024-0 {
     gap: 0px;
   }
+
   .w-1024-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-1024-33 {
     width: 33%;
   }
+
   .w-1024-16 {
     width: 16.666666%;
   }
+
   .mb-1024-100 {
     margin-bottom: 100px;
   }
+
   .mb-1024-95 {
     margin-bottom: 95px;
   }
+
   .mb-1024-90 {
     margin-bottom: 90px;
   }
+
   .mb-1024-85 {
     margin-bottom: 85px;
   }
+
   .mb-1024-80 {
     margin-bottom: 80px;
   }
+
   .mb-1024-75 {
     margin-bottom: 75px;
   }
+
   .mb-1024-70 {
     margin-bottom: 70px;
   }
+
   .mb-1024-65 {
     margin-bottom: 65px;
   }
+
   .mb-1024-60 {
     margin-bottom: 60px;
   }
+
   .mb-1024-55 {
     margin-bottom: 55px;
   }
+
   .mb-1024-50 {
     margin-bottom: 50px;
   }
+
   .mb-1024-45 {
     margin-bottom: 45px;
   }
+
   .mb-1024-40 {
     margin-bottom: 40px;
   }
+
   .mb-1024-35 {
     margin-bottom: 35px;
   }
+
   .mb-1024-30 {
     margin-bottom: 30px;
   }
+
   .mb-1024-25 {
     margin-bottom: 25px;
   }
+
   .mb-1024-20 {
     margin-bottom: 20px;
   }
+
   .mb-1024-15 {
     margin-bottom: 15px;
   }
+
   .mb-1024-10 {
     margin-bottom: 10px;
   }
+
   .mb-1024-5 {
     margin-bottom: 5px;
   }
+
   .mb-1024-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 990px) {
   .f-990-10 .f-col {
     width: 10%;
   }
+
   .f-990-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-990-8 .f-col {
     width: 12.5%;
   }
+
   .f-990-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-990-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-990-5 .f-col {
     width: 20%;
   }
+
   .f-990-4 .f-col {
     width: 25%;
   }
+
   .f-990-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-990-2 .f-col {
     width: 50%;
   }
+
   .f-990-1 .f-col {
     width: 100%;
   }
+
   .w-990-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-990-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .g-990-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-990-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-990-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-990-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-990-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-990-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-990-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-990-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-990-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-990-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-990-70 {
     gap: 70px;
   }
+
   .gp-990-65 {
     gap: 65px;
   }
+
   .gp-990-60 {
     gap: 60px;
   }
+
   .gp-990-55 {
     gap: 55px;
   }
+
   .gp-990-50 {
     gap: 50px;
   }
+
   .gp-990-45 {
     gap: 45px;
   }
+
   .gp-990-40 {
     gap: 40px;
   }
+
   .gp-990-35 {
     gap: 35px;
   }
+
   .gp-990-30 {
     gap: 30px;
   }
+
   .gp-990-25 {
     gap: 25px;
   }
+
   .gp-990-20 {
     gap: 20px;
   }
+
   .gp-990-15 {
     gap: 15px;
   }
+
   .gp-990-10 {
     gap: 10px;
   }
+
   .gp-990-5 {
     gap: 5px;
   }
+
   .gp-990-0 {
     gap: 0px;
   }
+
   .mb-990-100 {
     margin-bottom: 100px;
   }
+
   .mb-990-95 {
     margin-bottom: 95px;
   }
+
   .mb-990-90 {
     margin-bottom: 90px;
   }
+
   .mb-990-85 {
     margin-bottom: 85px;
   }
+
   .mb-990-80 {
     margin-bottom: 80px;
   }
+
   .mb-990-75 {
     margin-bottom: 75px;
   }
+
   .mb-990-70 {
     margin-bottom: 70px;
   }
+
   .mb-990-65 {
     margin-bottom: 65px;
   }
+
   .mb-990-60 {
     margin-bottom: 60px;
   }
+
   .mb-990-55 {
     margin-bottom: 55px;
   }
+
   .mb-990-50 {
     margin-bottom: 50px;
   }
+
   .mb-990-45 {
     margin-bottom: 45px;
   }
+
   .mb-990-40 {
     margin-bottom: 40px;
   }
+
   .mb-990-35 {
     margin-bottom: 35px;
   }
+
   .mb-990-30 {
     margin-bottom: 30px;
   }
+
   .mb-990-25 {
     margin-bottom: 25px;
   }
+
   .mb-990-20 {
     margin-bottom: 20px;
   }
+
   .mb-990-15 {
     margin-bottom: 15px;
   }
+
   .mb-990-10 {
     margin-bottom: 10px;
   }
+
   .mb-990-5 {
     margin-bottom: 5px;
   }
+
   .mb-990-0 {
     margin-bottom: 0px;
   }
+
   .w-990-33 {
     width: 33%;
   }
+
   .w-990-16 {
     width: 16.666666%;
   }
+
   .mb-990-100 {
     margin-bottom: 100px;
   }
+
   .mb-990-95 {
     margin-bottom: 95px;
   }
+
   .mb-990-90 {
     margin-bottom: 90px;
   }
+
   .mb-990-85 {
     margin-bottom: 85px;
   }
+
   .mb-990-80 {
     margin-bottom: 80px;
   }
+
   .mb-990-75 {
     margin-bottom: 75px;
   }
+
   .mb-990-70 {
     margin-bottom: 70px;
   }
+
   .mb-990-65 {
     margin-bottom: 65px;
   }
+
   .mb-990-60 {
     margin-bottom: 60px;
   }
+
   .mb-990-55 {
     margin-bottom: 55px;
   }
+
   .mb-990-50 {
     margin-bottom: 50px;
   }
+
   .mb-990-45 {
     margin-bottom: 45px;
   }
+
   .mb-990-40 {
     margin-bottom: 40px;
   }
+
   .mb-990-35 {
     margin-bottom: 35px;
   }
+
   .mb-990-30 {
     margin-bottom: 30px;
   }
+
   .mb-990-25 {
     margin-bottom: 25px;
   }
+
   .mb-990-20 {
     margin-bottom: 20px;
   }
+
   .mb-990-15 {
     margin-bottom: 15px;
   }
+
   .mb-990-10 {
     margin-bottom: 10px;
   }
+
   .mb-990-5 {
     margin-bottom: 5px;
   }
+
   .mb-990-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 768px) {
   .f-768-10 .f-col {
     width: 10%;
   }
+
   .f-768-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-768-8 .f-col {
     width: 12.5%;
   }
+
   .f-768-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-768-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-768-5 .f-col {
     width: 20%;
   }
+
   .f-768-4 .f-col {
     width: 25%;
   }
+
   .f-768-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-768-2 .f-col {
     width: 50%;
   }
+
   .f-768-1 .f-col {
     width: 100%;
   }
+
   .w-768-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-768-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .g-768-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-768-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-768-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-768-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-768-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-768-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-768-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-768-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-768-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-768-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-768-70 {
     gap: 70px;
   }
+
   .gp-768-65 {
     gap: 65px;
   }
+
   .gp-768-60 {
     gap: 60px;
   }
+
   .gp-768-55 {
     gap: 55px;
   }
+
   .gp-768-50 {
     gap: 50px;
   }
+
   .gp-768-45 {
     gap: 45px;
   }
+
   .gp-768-40 {
     gap: 40px;
   }
+
   .gp-768-35 {
     gap: 35px;
   }
+
   .gp-768-30 {
     gap: 30px;
   }
+
   .gp-768-25 {
     gap: 25px;
   }
+
   .gp-768-20 {
     gap: 20px;
   }
+
   .gp-768-15 {
     gap: 15px;
   }
+
   .gp-768-10 {
     gap: 10px;
   }
+
   .gp-768-5 {
     gap: 5px;
   }
+
   .gp-768-0 {
     gap: 0px;
   }
+
   .w-768-33 {
     width: 33%;
   }
+
   .w-768-16 {
     width: 16.666666%;
   }
+
   .mb-768-100 {
     margin-bottom: 100px;
   }
+
   .mb-768-95 {
     margin-bottom: 95px;
   }
+
   .mb-768-90 {
     margin-bottom: 90px;
   }
+
   .mb-768-85 {
     margin-bottom: 85px;
   }
+
   .mb-768-80 {
     margin-bottom: 80px;
   }
+
   .mb-768-75 {
     margin-bottom: 75px;
   }
+
   .mb-768-70 {
     margin-bottom: 70px;
   }
+
   .mb-768-65 {
     margin-bottom: 65px;
   }
+
   .mb-768-60 {
     margin-bottom: 60px;
   }
+
   .mb-768-55 {
     margin-bottom: 55px;
   }
+
   .mb-768-50 {
     margin-bottom: 50px;
   }
+
   .mb-768-45 {
     margin-bottom: 45px;
   }
+
   .mb-768-40 {
     margin-bottom: 40px;
   }
+
   .mb-768-35 {
     margin-bottom: 35px;
   }
+
   .mb-768-30 {
     margin-bottom: 30px;
   }
+
   .mb-768-25 {
     margin-bottom: 25px;
   }
+
   .mb-768-20 {
     margin-bottom: 20px;
   }
+
   .mb-768-15 {
     margin-bottom: 15px;
   }
+
   .mb-768-10 {
     margin-bottom: 10px;
   }
+
   .mb-768-5 {
     margin-bottom: 5px;
   }
+
   .mb-768-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 640px) {
   .f-640-10 .f-col {
     width: 10%;
   }
+
   .f-640-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-640-8 .f-col {
     width: 12.5%;
   }
+
   .f-640-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-640-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-640-5 .f-col {
     width: 20%;
   }
+
   .f-640-4 .f-col {
     width: 25%;
   }
+
   .f-640-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-640-2 .f-col {
     width: 50%;
   }
+
   .f-640-1 .f-col {
     width: 100%;
   }
+
   .w-640-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-640-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .g-640-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-640-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-640-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-640-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-640-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-640-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-640-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-640-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-640-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-640-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-640-70 {
     gap: 70px;
   }
+
   .gp-640-65 {
     gap: 65px;
   }
+
   .gp-640-60 {
     gap: 60px;
   }
+
   .gp-640-55 {
     gap: 55px;
   }
+
   .gp-640-50 {
     gap: 50px;
   }
+
   .gp-640-45 {
     gap: 45px;
   }
+
   .gp-640-40 {
     gap: 40px;
   }
+
   .gp-640-35 {
     gap: 35px;
   }
+
   .gp-640-30 {
     gap: 30px;
   }
+
   .gp-640-25 {
     gap: 25px;
   }
+
   .gp-640-20 {
     gap: 20px;
   }
+
   .gp-640-15 {
     gap: 15px;
   }
+
   .gp-640-10 {
     gap: 10px;
   }
+
   .gp-640-5 {
     gap: 5px;
   }
+
   .gp-640-0 {
     gap: 0px;
   }
+
   .w-640-33 {
     width: 33%;
   }
+
   .w-640-16 {
     width: 16.666666%;
   }
+
   .mb-640-100 {
     margin-bottom: 100px;
   }
+
   .mb-640-95 {
     margin-bottom: 95px;
   }
+
   .mb-640-90 {
     margin-bottom: 90px;
   }
+
   .mb-640-85 {
     margin-bottom: 85px;
   }
+
   .mb-640-80 {
     margin-bottom: 80px;
   }
+
   .mb-640-75 {
     margin-bottom: 75px;
   }
+
   .mb-640-70 {
     margin-bottom: 70px;
   }
+
   .mb-640-65 {
     margin-bottom: 65px;
   }
+
   .mb-640-60 {
     margin-bottom: 60px;
   }
+
   .mb-640-55 {
     margin-bottom: 55px;
   }
+
   .mb-640-50 {
     margin-bottom: 50px;
   }
+
   .mb-640-45 {
     margin-bottom: 45px;
   }
+
   .mb-640-40 {
     margin-bottom: 40px;
   }
+
   .mb-640-35 {
     margin-bottom: 35px;
   }
+
   .mb-640-30 {
     margin-bottom: 30px;
   }
+
   .mb-640-25 {
     margin-bottom: 25px;
   }
+
   .mb-640-20 {
     margin-bottom: 20px;
   }
+
   .mb-640-15 {
     margin-bottom: 15px;
   }
+
   .mb-640-10 {
     margin-bottom: 10px;
   }
+
   .mb-640-5 {
     margin-bottom: 5px;
   }
+
   .mb-640-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 576px) {
   .f-576-10 .f-col {
     width: 10%;
   }
+
   .f-576-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-576-8 .f-col {
     width: 12.5%;
   }
+
   .f-576-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-576-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-576-5 .f-col {
     width: 20%;
   }
+
   .f-576-4 .f-col {
     width: 25%;
   }
+
   .f-576-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-576-2 .f-col {
     width: 50%;
   }
+
   .f-576-1 .f-col {
     width: 100%;
   }
+
   .g-576-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-576-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-576-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-576-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-576-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-576-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-576-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-576-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-576-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-576-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-576-70 {
     gap: 70px;
   }
+
   .gp-576-65 {
     gap: 65px;
   }
+
   .gp-576-60 {
     gap: 60px;
   }
+
   .gp-576-55 {
     gap: 55px;
   }
+
   .gp-576-50 {
     gap: 50px;
   }
+
   .gp-576-45 {
     gap: 45px;
   }
+
   .gp-576-40 {
     gap: 40px;
   }
+
   .gp-576-35 {
     gap: 35px;
   }
+
   .gp-576-30 {
     gap: 30px;
   }
+
   .gp-576-25 {
     gap: 25px;
   }
+
   .gp-576-20 {
     gap: 20px;
   }
+
   .gp-576-15 {
     gap: 15px;
   }
+
   .gp-576-10 {
     gap: 10px;
   }
+
   .gp-576-5 {
     gap: 5px;
   }
+
   .gp-576-0 {
     gap: 0px;
   }
+
   .w-576-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-576-33 {
     width: 33%;
   }
+
   .w-576-16 {
     width: 16.666666%;
   }
+
   .mb-576-100 {
     margin-bottom: 100px;
   }
+
   .mb-576-95 {
     margin-bottom: 95px;
   }
+
   .mb-576-90 {
     margin-bottom: 90px;
   }
+
   .mb-576-85 {
     margin-bottom: 85px;
   }
+
   .mb-576-80 {
     margin-bottom: 80px;
   }
+
   .mb-576-75 {
     margin-bottom: 75px;
   }
+
   .mb-576-70 {
     margin-bottom: 70px;
   }
+
   .mb-576-65 {
     margin-bottom: 65px;
   }
+
   .mb-576-60 {
     margin-bottom: 60px;
   }
+
   .mb-576-55 {
     margin-bottom: 55px;
   }
+
   .mb-576-50 {
     margin-bottom: 50px;
   }
+
   .mb-576-45 {
     margin-bottom: 45px;
   }
+
   .mb-576-40 {
     margin-bottom: 40px;
   }
+
   .mb-576-35 {
     margin-bottom: 35px;
   }
+
   .mb-576-30 {
     margin-bottom: 30px;
   }
+
   .mb-576-25 {
     margin-bottom: 25px;
   }
+
   .mb-576-20 {
     margin-bottom: 20px;
   }
+
   .mb-576-15 {
     margin-bottom: 15px;
   }
+
   .mb-576-10 {
     margin-bottom: 10px;
   }
+
   .mb-576-5 {
     margin-bottom: 5px;
   }
+
   .mb-576-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 480px) {
   .f-480-10 .f-col {
     width: 10%;
   }
+
   .f-480-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-480-8 .f-col {
     width: 12.5%;
   }
+
   .f-480-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-480-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-480-5 .f-col {
     width: 20%;
   }
+
   .f-480-4 .f-col {
     width: 25%;
   }
+
   .f-480-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-480-2 .f-col {
     width: 50%;
   }
+
   .f-480-1 .f-col {
     width: 100%;
   }
+
   .w-480-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-480-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .g-480-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-480-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-480-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-480-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-480-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-480-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-480-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-480-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-480-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-480-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-480-70 {
     gap: 70px;
   }
+
   .gp-480-65 {
     gap: 65px;
   }
+
   .gp-480-60 {
     gap: 60px;
   }
+
   .gp-480-55 {
     gap: 55px;
   }
+
   .gp-480-50 {
     gap: 50px;
   }
+
   .gp-480-45 {
     gap: 45px;
   }
+
   .gp-480-40 {
     gap: 40px;
   }
+
   .gp-480-35 {
     gap: 35px;
   }
+
   .gp-480-30 {
     gap: 30px;
   }
+
   .gp-480-25 {
     gap: 25px;
   }
+
   .gp-480-20 {
     gap: 20px;
   }
+
   .gp-480-15 {
     gap: 15px;
   }
+
   .gp-480-10 {
     gap: 10px;
   }
+
   .gp-480-5 {
     gap: 5px;
   }
+
   .gp-480-0 {
     gap: 0px;
   }
+
   .w-480-33 {
     width: 33%;
   }
+
   .w-480-16 {
     width: 16.666666%;
   }
+
   .mb-480-100 {
     margin-bottom: 100px;
   }
+
   .mb-480-95 {
     margin-bottom: 95px;
   }
+
   .mb-480-90 {
     margin-bottom: 90px;
   }
+
   .mb-480-85 {
     margin-bottom: 85px;
   }
+
   .mb-480-80 {
     margin-bottom: 80px;
   }
+
   .mb-480-75 {
     margin-bottom: 75px;
   }
+
   .mb-480-70 {
     margin-bottom: 70px;
   }
+
   .mb-480-65 {
     margin-bottom: 65px;
   }
+
   .mb-480-60 {
     margin-bottom: 60px;
   }
+
   .mb-480-55 {
     margin-bottom: 55px;
   }
+
   .mb-480-50 {
     margin-bottom: 50px;
   }
+
   .mb-480-45 {
     margin-bottom: 45px;
   }
+
   .mb-480-40 {
     margin-bottom: 40px;
   }
+
   .mb-480-35 {
     margin-bottom: 35px;
   }
+
   .mb-480-30 {
     margin-bottom: 30px;
   }
+
   .mb-480-25 {
     margin-bottom: 25px;
   }
+
   .mb-480-20 {
     margin-bottom: 20px;
   }
+
   .mb-480-15 {
     margin-bottom: 15px;
   }
+
   .mb-480-10 {
     margin-bottom: 10px;
   }
+
   .mb-480-5 {
     margin-bottom: 5px;
   }
+
   .mb-480-0 {
     margin-bottom: 0px;
   }
 }
+
 @media all and (max-width: 400px) {
   .f-400-10 .f-col {
     width: 10%;
   }
+
   .f-400-9 .f-col {
     width: 11.11111111%;
   }
+
   .f-400-8 .f-col {
     width: 12.5%;
   }
+
   .f-400-7 .f-col {
     width: 14.28571429%;
   }
+
   .f-400-6 .f-col {
     width: 16.66666667%;
   }
+
   .f-400-5 .f-col {
     width: 20%;
   }
+
   .f-400-4 .f-col {
     width: 25%;
   }
+
   .f-400-3 .f-col {
     width: 33.33333333%;
   }
+
   .f-400-2 .f-col {
     width: 50%;
   }
+
   .f-400-1 .f-col {
     width: 100%;
   }
+
   .w-400-100 {
     width: 100%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-95 {
     width: 95%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-90 {
     width: 90%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-85 {
     width: 85%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-80 {
     width: 80%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-75 {
     width: 75%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-70 {
     width: 70%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-65 {
     width: 65%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-60 {
     width: 60%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-55 {
     width: 55%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-50 {
     width: 50%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-45 {
     width: 45%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-40 {
     width: 40%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-35 {
     width: 35%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-30 {
     width: 30%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-25 {
     width: 25%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-20 {
     width: 20%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-15 {
     width: 15%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-10 {
     width: 10%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .w-400-5 {
     width: 5%;
     padding-left: 15px;
     padding-right: 15px;
   }
+
   .g-400-10 {
     grid-template-columns: repeat(10, 1fr);
   }
+
   .g-400-9 {
     grid-template-columns: repeat(9, 1fr);
   }
+
   .g-400-8 {
     grid-template-columns: repeat(8, 1fr);
   }
+
   .g-400-7 {
     grid-template-columns: repeat(7, 1fr);
   }
+
   .g-400-6 {
     grid-template-columns: repeat(6, 1fr);
   }
+
   .g-400-5 {
     grid-template-columns: repeat(5, 1fr);
   }
+
   .g-400-4 {
     grid-template-columns: repeat(4, 1fr);
   }
+
   .g-400-3 {
     grid-template-columns: repeat(3, 1fr);
   }
+
   .g-400-2 {
     grid-template-columns: repeat(2, 1fr);
   }
+
   .g-400-1 {
     grid-template-columns: repeat(1, 1fr);
   }
+
   .gp-400-70 {
     gap: 70px;
   }
+
   .gp-400-65 {
     gap: 65px;
   }
+
   .gp-400-60 {
     gap: 60px;
   }
+
   .gp-400-55 {
     gap: 55px;
   }
+
   .gp-400-50 {
     gap: 50px;
   }
+
   .gp-400-45 {
     gap: 45px;
   }
+
   .gp-400-40 {
     gap: 40px;
   }
+
   .gp-400-35 {
     gap: 35px;
   }
+
   .gp-400-30 {
     gap: 30px;
   }
+
   .gp-400-25 {
     gap: 25px;
   }
+
   .gp-400-20 {
     gap: 20px;
   }
+
   .gp-400-15 {
     gap: 15px;
   }
+
   .gp-400-10 {
     gap: 10px;
   }
+
   .gp-400-5 {
     gap: 5px;
   }
+
   .gp-400-0 {
     gap: 0px;
   }
+
   .w-400-33 {
     width: 33%;
   }
+
   .w-400-16 {
     width: 16.666666%;
   }
+
   .mb-400-100 {
     margin-bottom: 100px;
   }
+
   .mb-400-95 {
     margin-bottom: 95px;
   }
+
   .mb-400-90 {
     margin-bottom: 90px;
   }
+
   .mb-400-85 {
     margin-bottom: 85px;
   }
+
   .mb-400-80 {
     margin-bottom: 80px;
   }
+
   .mb-400-75 {
     margin-bottom: 75px;
   }
+
   .mb-400-70 {
     margin-bottom: 70px;
   }
+
   .mb-400-65 {
     margin-bottom: 65px;
   }
+
   .mb-400-60 {
     margin-bottom: 60px;
   }
+
   .mb-400-55 {
     margin-bottom: 55px;
   }
+
   .mb-400-50 {
     margin-bottom: 50px;
   }
+
   .mb-400-45 {
     margin-bottom: 45px;
   }
+
   .mb-400-40 {
     margin-bottom: 40px;
   }
+
   .mb-400-35 {
     margin-bottom: 35px;
   }
+
   .mb-400-30 {
     margin-bottom: 30px;
   }
+
   .mb-400-25 {
     margin-bottom: 25px;
   }
+
   .mb-400-20 {
     margin-bottom: 20px;
   }
+
   .mb-400-15 {
     margin-bottom: 15px;
   }
+
   .mb-400-10 {
     margin-bottom: 10px;
   }
+
   .mb-400-5 {
     margin-bottom: 5px;
   }
+
   .mb-400-0 {
     margin-bottom: 0px;
   }
 }
+
 /*==========================================================================
 => Global Styles
 ========================================================================== */
@@ -3364,6 +4264,7 @@ input[type=number] {
   -moz-box-sizing: border-box;
   box-sizing: border-box;
 }
+
 article,
 aside,
 details,
@@ -3378,48 +4279,59 @@ section,
 summary {
   display: block;
 }
+
 audio,
 canvas,
 video {
   display: inline-block;
 }
+
 audio:not([controls]) {
   display: none;
   height: 0;
 }
+
 [hidden] {
   display: none;
 }
+
 html {
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
   width: 100%;
 }
+
 body {
   width: 100%;
   margin: 0;
   padding: 0;
   overflow-x: hidden;
 }
+
 abbr[title] {
   border-bottom: 1px dotted;
 }
+
 b,
 strong {
   font-weight: bold;
 }
+
 dfn {
   font-style: italic;
 }
+
 hr {
   -moz-box-sizing: content-box;
   box-sizing: content-box;
   height: 0;
 }
+
 mark {
   background: #ff0;
   color: #000;
 }
+
 code,
 kbd,
 pre,
@@ -3427,12 +4339,15 @@ samp {
   font-family: monospace, serif;
   font-size: 1em;
 }
+
 pre {
   white-space: pre-wrap;
 }
+
 small {
   font-size: 80%;
 }
+
 sub,
 sup {
   font-size: 75%;
@@ -3440,27 +4355,34 @@ sup {
   position: relative;
   vertical-align: baseline;
 }
+
 sup {
   top: -0.5em;
 }
+
 sub {
   bottom: -0.25em;
 }
+
 svg:not(:root) {
   overflow: hidden;
 }
+
 figure {
   margin: 0;
 }
+
 fieldset {
   border: 1px solid #c0c0c0;
   margin: 0 2px;
   padding: 0.35em 0.625em 0.75em;
 }
+
 legend {
   border: 0;
   padding: 0;
 }
+
 button,
 input,
 select,
@@ -3469,14 +4391,17 @@ textarea {
   font-size: 100%;
   margin: 0;
 }
+
 button,
 input {
   line-height: normal;
 }
+
 button,
 select {
   text-transform: none;
 }
+
 button,
 html input[type="button"],
 input[type="reset"],
@@ -3484,38 +4409,46 @@ input[type="submit"] {
   -webkit-appearance: button;
   cursor: pointer;
 }
+
 button[disabled],
 html input[disabled] {
   cursor: default;
 }
+
 input[type="checkbox"],
 input[type="radio"] {
   box-sizing: border-box;
   padding: 0;
 }
+
 input[type="search"] {
   -webkit-appearance: textfield;
   -moz-box-sizing: content-box;
   -webkit-box-sizing: content-box;
   box-sizing: content-box;
 }
+
 input[type="search"]::-webkit-search-cancel-button,
 input[type="search"]::-webkit-search-decoration {
   -webkit-appearance: none;
 }
+
 button::-moz-focus-inner,
 input::-moz-focus-inner {
   border: 0;
   padding: 0;
 }
+
 textarea {
   overflow: auto;
   vertical-align: top;
 }
+
 table {
   border-collapse: collapse;
   border-spacing: 0;
 }
+
 input,
 button,
 select,
@@ -3524,26 +4457,31 @@ textarea {
   font-size: inherit;
   line-height: inherit;
 }
+
 button,
 input,
 select[multiple],
 textarea {
   background-image: none;
 }
+
 a {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
   text-decoration: none;
 }
+
 a:hover {
   text-decoration: none;
 }
+
 a:active,
 a:hover,
 a:focus {
   outline: 0;
   text-decoration: none;
 }
+
 img {
   max-width: 100%;
   width: 100%;
@@ -3551,47 +4489,56 @@ img {
   border: 0;
   vertical-align: middle;
 }
+
 img.obj-cover {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
+
 img.obj-contain {
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
+
 ul {
   list-style: none;
   padding: 0;
   margin: 0;
 }
+
 ul,
 ol,
 dl {
   -webkit-margin-after: 0;
   -webkit-margin-before: 0;
 }
+
 hr {
   margin-top: 20px;
   margin-bottom: 20px;
   border: 0;
   border-top: 1px solid #CFD1D4;
 }
+
 /*==========================================================================
 => checkbox contact form 7
 ========================================================================== */
 span.wpcf7-list-item {
   display: block;
 }
+
 .wpcf7-list-item {
   display: flex;
   align-items: center;
   margin: 0 0 40px 0;
 }
+
 .wpcf7-list-item input {
   display: none;
 }
+
 .wpcf7-list-item-label {
   font-size: 24px;
   line-height: 1.1;
@@ -3601,7 +4548,8 @@ span.wpcf7-list-item {
   padding-left: 48px;
   display: block;
 }
-.wpcf7-list-item input[type="checkbox"] ~ span::before {
+
+.wpcf7-list-item input[type="checkbox"]~span::before {
   content: "";
   -webkit-appearance: none;
   background-color: transparent;
@@ -3616,7 +4564,8 @@ span.wpcf7-list-item {
   height: 26px;
   border-radius: 6px;
 }
-.wpcf7-list-item input[type="checkbox"]:checked ~ span::after {
+
+.wpcf7-list-item input[type="checkbox"]:checked~span::after {
   content: "";
   display: block;
   position: absolute;
@@ -3629,24 +4578,29 @@ span.wpcf7-list-item {
   transform: rotate(45deg);
   border-bottom-right-radius: 2px;
 }
-.wpcf7-list-item input[type="checkbox"]:checked ~ span::before {
+
+.wpcf7-list-item input[type="checkbox"]:checked~span::before {
   background: #03333F;
   border: 1px solid #03333F;
 }
+
 .wpcf7-list-item-label::before,
 .wpcf7-list-item-label::after {
   content: " ";
   display: none;
 }
+
 .wpcf7-form .button {
   margin-right: 10px;
 }
+
 .wpcf7 form.invalid .wpcf7-response-output,
 .wpcf7 form.unaccepted .wpcf7-response-output,
 .wpcf7 form.payment-required .wpcf7-response-output {
   border: none;
   color: #ff6900;
 }
+
 /*==========================================================================
 => buttons
 ========================================================================== */
@@ -3668,44 +4622,54 @@ span.wpcf7-list-item {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .button:hover {
   background: transparent;
   border: 1px solid var(--button-fill);
   color: var(--button-fill);
 }
+
 .button.line {
   background: transparent;
   border: 1px solid var(--button-line);
   color: var(--button-line);
 }
+
 .button.line:hover {
   background: var(--button-line);
   border: 1px solid var(--button-line);
   color: #fff;
 }
+
 .button:hover,
 .button:focus,
 .button:active {
   text-decoration: none;
   outline: none;
 }
+
 button:focus {
   outline: none;
 }
+
 .button--block {
   width: 100%;
 }
+
 .button svg {
   position: relative;
   top: -2px;
 }
+
 .button svg path {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .button .phone {
   margin-right: 5px;
 }
+
 /*==========================================================================
 => Form Elements
 ========================================================================== */
@@ -3713,41 +4677,50 @@ button:focus {
   padding: 50px 0;
   border-bottom: 1px solid #ddd;
 }
+
 .element-section .ehdn1 {
   margin-bottom: 30px;
 }
+
 .element-section .ehdn2 {
   font-size: 18px;
   margin-bottom: 20px;
   margin-top: 30px;
 }
+
 .myElem {
   display: block;
   border: 1px solid #ccc;
   padding: 20px;
   text-align: center;
 }
+
 .form-grp,
 .form-textarea-group {
   position: relative;
   margin-bottom: 30px;
 }
+
 .form-grp .inputError {
   border-bottom: 1px solid var(--input-error);
 }
+
 .error-msg {
   font-size: 12px;
   color: var(--input-error);
   margin: 0;
 }
+
 .error-msg2 {
   font-size: 12px;
   color: var(--input-error);
   margin-bottom: 20px;
 }
+
 .whatsapp {
   margin-right: 0;
 }
+
 .form-field {
   height: var(--input-height);
   font-size: var(--input-fs-main);
@@ -3762,18 +4735,21 @@ button:focus {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .form-field:-webkit-autofill,
 .form-field:-webkit-autofill:hover,
 .form-field:-webkit-autofill:focus,
 .form-field:-webkit-autofill:active {
   -webkit-box-shadow: 0 0 0 30px white inset !important;
 }
+
 .form-field:focus,
 .form-field.field--not-empty {
   border: 0;
   border-bottom: 1px solid #000;
 }
-.form-field ~ .form-label {
+
+.form-field~.form-label {
   color: #aaa;
   position: absolute;
   font-size: var(--input-fs-main);
@@ -3784,20 +4760,23 @@ button:focus {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
-.form-field:focus ~ .form-label,
-.form-field.field--not-empty ~ .form-label,
+
+.form-field:focus~.form-label,
+.form-field.field--not-empty~.form-label,
 .form-grp.sTop .form-label {
   font-size: var(--input-fs-top);
   background: #fff;
   top: -10px;
   z-index: 2;
 }
+
 .form-textarea-group .form-field {
   height: 150px;
   line-height: 1.4;
   padding: 15px 0;
   resize: none;
 }
+
 /* Password View */
 .form-grp.int-padl input,
 .form-grp.form-grp-var input,
@@ -3805,10 +4784,12 @@ button:focus {
 .form-grp.form-grp-var select {
   padding-left: 50px;
 }
+
 .form-grp.int-padr input,
 .form-grp.int-padr select {
   padding-right: 50px;
 }
+
 .form-grp .view-pass {
   position: absolute;
   right: 10px;
@@ -3818,12 +4799,15 @@ button:focus {
   cursor: pointer;
   z-index: 9;
 }
+
 .form-grp.disabled-field {
   background: #f5f5f5;
 }
+
 .form-grp.disabled-field .form-field {
   border-color: #f5f5f5;
 }
+
 .form-grp.disabled-field .form-label {
   color: #999;
   background: transparent;
@@ -3831,9 +4815,10 @@ button:focus {
   transition: all 0s ease-in-out;
   -webkit-transition: all 0s ease-in-out;
 }
+
 /* Password View end */
 /* date Picker */
-.datetimepicker-input ~ i {
+.datetimepicker-input~i {
   position: absolute;
   right: 20px;
   top: 25px;
@@ -3841,6 +4826,7 @@ button:focus {
   font-size: 22px;
   color: #A7B3C4;
 }
+
 .daterangepicker select.hourselect,
 .daterangepicker select.minuteselect,
 .daterangepicker select.secondselect,
@@ -3857,6 +4843,7 @@ button:focus {
   background: transparent url(../img/drop-down-arrow.svg) no-repeat calc(100% - 5px) center / 10px;
   -webkit-appearance: none;
 }
+
 .daterangepicker {
   border: 0;
   color: #425061;
@@ -3871,12 +4858,15 @@ button:focus {
   padding: 10px;
   z-index: 10000;
 }
+
 .daterangepicker td.start-date {
   border-radius: 50% 0 0 50%;
 }
+
 .daterangepicker td.end-date {
   border-radius: 0 50% 50% 0;
 }
+
 .daterangepicker .calendar-table .next span,
 .daterangepicker .calendar-table .prev span {
   color: #A7B3C4;
@@ -3884,10 +4874,12 @@ button:focus {
   -webkit-transform: rotate(0deg);
   transform: rotate(0deg);
 }
+
 .daterangepicker .calendar-table .next span:hover,
 .daterangepicker .calendar-table .prev span:hover {
   color: #3592cf;
 }
+
 .daterangepicker .calendar-table .next span:before,
 .daterangepicker .calendar-table .prev span:before {
   border: 1px solid #A7B3C4;
@@ -3902,22 +4894,27 @@ button:focus {
   line-height: 24px;
   font-size: 10px;
 }
+
 .daterangepicker .calendar-table .next span:hover:before,
 .daterangepicker .calendar-table .prev span:hover:before {
   border: 1px solid #3490cf;
 }
+
 .daterangepicker .calendar-table .next span:before {
   content: "\e918";
   font-family: 'icomoon' !important;
 }
+
 .daterangepicker .calendar-table .prev span:before {
   content: "\e912";
   font-family: 'icomoon' !important;
 }
+
 .daterangepicker .calendar-table th,
 .daterangepicker .calendar-table td {
   height: 32px;
 }
+
 .daterangepicker .btn-primary {
   font-family: "medium";
   border-color: transparent;
@@ -3925,53 +4922,65 @@ button:focus {
   color: #fff;
   box-shadow: none !important;
 }
+
 .daterangepicker:before {
   border-bottom: 0;
 }
+
 .daterangepicker .calendar-table th {
   font-family: "bold";
   font-size: 14px;
   color: #000000;
 }
+
 .daterangepicker th.month {
   font-family: "medium";
   font-size: 18px;
   letter-spacing: 0.01em;
   color: #000;
 }
+
 .daterangepicker td.in-range {
   background-color: #3592cf;
   color: #fff;
 }
+
 .daterangepicker td.active,
 .daterangepicker td.active:hover {
   background-color: #3592cf;
 }
+
 .daterangepicker .calendar-table td {
   font-family: "regular";
   font-size: 14px;
 }
+
 .daterangepicker td.off,
 .daterangepicker td.off.in-range,
 .daterangepicker td.off.start-date,
 .daterangepicker td.off.end-date {
   color: rgba(167, 179, 196, 0.5);
 }
+
 .daterangepicker th.available:hover {
   background-color: transparent;
 }
+
 .daterangepicker.show-calendar .drp-buttons {
   border-top: 0;
 }
+
 .daterangepicker.show-calendar .drp-buttons .drp-selected,
 .daterangepicker.show-calendar .drp-buttons .cancelBtn {
   display: none;
 }
+
 .daterangepicker .drp-buttons .btn {
   margin-left: 0;
   width: 100%;
   padding: 6px 8px;
 }
+
 .daterangepicker td.start-date.end-date {
   -webkit-border-radius: 50%;
   -moz-border-radius: 50%;
@@ -3979,6 +4988,7 @@ button:focus {
   border-radius: 50%;
   background-color: #1baac4;
 }
+
 /* date Picker end */
 /* Select */
 .select-field {
@@ -3987,14 +4997,17 @@ button:focus {
   -moz-appearance: none;
   appearance: none;
 }
+
 .select-field option {
   color: #9fa4a9;
 }
+
 .select-field option:checked,
 .select-field option:hover {
   background: #7cb2f6;
   color: #fff;
 }
+
 /* // Select */
 /* Placeholder */
 .form-grp input::-webkit-input-placeholder,
@@ -4002,9 +5015,11 @@ button:focus {
 .form-grp input::placeholder {
   color: rgba(255, 255, 255, 0.5);
 }
+
 .form-grp input::-webkit-input-placeholder {
   color: rgba(255, 255, 255, 0.5);
 }
+
 /* Placeholder end */
 label.error {
   font-weight: 400;
@@ -4015,6 +5030,7 @@ label.error {
   color: #f71336;
   position: relative;
 }
+
 /*==========================================================================
 => Radio Small
 ========================================================================== */
@@ -4024,11 +5040,13 @@ label.error {
   margin-right: 20px;
   margin-bottom: 30px;
 }
+
 .radio-box input {
   position: absolute;
   width: 0;
   opacity: 0;
 }
+
 .radio-box label {
   font-size: 18px;
   color: #000;
@@ -4038,6 +5056,7 @@ label.error {
   cursor: pointer;
   position: relative;
 }
+
 .radio-box label:before {
   content: "";
   width: 25px;
@@ -4052,18 +5071,23 @@ label.error {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
-.radio-box input:checked ~ label::before {
+
+.radio-box input:checked~label::before {
   border: 7px solid #000;
 }
+
 .radio-box label.error {
   display: none !important;
 }
-.radio-box input.error ~ label {
+
+.radio-box input.error~label {
   color: #ff2323;
 }
-.radio-box input.error ~ .chk-label:before {
+
+.radio-box input.error~.chk-label:before {
   border: 1px solid #ff2323;
 }
+
 /* // Radio Box */
 /*==========================================================================
 => Checkbox Small
@@ -4073,11 +5097,13 @@ label.error {
   display: inline-block;
   margin-bottom: 30px;
 }
+
 .checkbox-box input {
   position: absolute;
   width: 0;
   opacity: 0;
 }
+
 .checkbox-box input.only-chkbox {
   position: absolute;
   width: 20px;
@@ -4088,6 +5114,7 @@ label.error {
   z-index: 2;
   opacity: 0;
 }
+
 .checkbox-box .chk-label {
   font-size: 16px;
   color: #30223b;
@@ -4100,6 +5127,7 @@ label.error {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .checkbox-box .chk-label:before {
   content: "";
   width: 22px;
@@ -4114,6 +5142,7 @@ label.error {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .checkbox-box .chk-label:after {
   content: "";
   border-radius: 3px;
@@ -4122,32 +5151,40 @@ label.error {
   left: 5px;
   top: 7px;
 }
-.checkbox-box input:checked ~ .chk-label::after {
+
+.checkbox-box input:checked~.chk-label::after {
   font-family: 'icomoon' !important;
   content: "\e92d";
   color: #000;
   font-size: 12px;
 }
+
 .checkbox-box label.error {
   display: none !important;
 }
-.checkbox-box input.error ~ .chk-label {
+
+.checkbox-box input.error~.chk-label {
   color: #ff2323;
 }
-.checkbox-box input.error ~ .chk-label:before {
+
+.checkbox-box input.error~.chk-label:before {
   border: 1px solid #ff2323;
 }
+
 /* // Checkbox */
 /* checkbox 2 */
 .checkbox-box.chk-rd .chk-label:before {
   border-radius: 100%;
 }
-.checkbox-box input:checked ~ .chk-label::before {
+
+.checkbox-box input:checked~.chk-label::before {
   background: #000;
 }
-.checkbox-box input:checked ~ .chk-label::after {
+
+.checkbox-box input:checked~.chk-label::after {
   color: #ffffff;
 }
+
 /* checkbox 2 end */
 /* checkbox 3 */
 .checkbox-box.check-three {
@@ -4155,6 +5192,7 @@ label.error {
   margin-bottom: 0;
   padding-bottom: 30px;
 }
+
 .checkbox-box.check-three label {
   border: 1px solid #e7e9ec;
   text-align: center;
@@ -4167,41 +5205,50 @@ label.error {
   justify-content: center;
   flex-direction: column;
 }
+
 .checkbox-box.check-three label i {
   display: block;
   font-size: 60px;
   margin-bottom: 20px;
   color: #8594AF;
 }
+
 .checkbox-box.check-three label span {
   border-radius: 8px;
   font-size: 18px;
   color: #8594af;
 }
+
 .checkbox-box.check-three label:before {
   border-radius: 100%;
   border: 1px solid #000;
 }
+
 .checkbox-box.check-three label:before,
 .checkbox-box.check-three label:after {
   left: inherit;
   right: 15px;
   top: 15px;
 }
-.checkbox-box.check-three input:checked ~ .chk-label {
+
+.checkbox-box.check-three input:checked~.chk-label {
   border: 1px solid #000;
 }
-.checkbox-box.check-three input:checked ~ .chk-label span {
+
+.checkbox-box.check-three input:checked~.chk-label span {
   font-family: 700;
   color: #30223b;
 }
-.checkbox-box.check-three input:checked ~ .chk-label i {
+
+.checkbox-box.check-three input:checked~.chk-label i {
   color: #000;
 }
-.checkbox-box.check-three input:checked ~ .chk-label .home-img {
+
+.checkbox-box.check-three input:checked~.chk-label .home-img {
   filter: none;
 }
-.checkbox-box.check-three input:checked ~ .chk-label::after {
+
+.checkbox-box.check-three input:checked~.chk-label::after {
   width: 22px;
   height: 22px;
   border-radius: 100%;
@@ -4217,11 +5264,13 @@ label.error {
   justify-content: center;
   align-items: center;
 }
+
 /* checkbox 3 end */
 /* checkbox 4 */
 .checkbox-box.chk-four {
   margin-right: 10px;
 }
+
 .checkbox-box.chk-four label {
   padding: 7px 15px;
   border: 1px solid #DDE3EE;
@@ -4235,6 +5284,7 @@ label.error {
   justify-content: flex-start;
   align-items: center;
 }
+
 .checkbox-box.chk-four label i {
   font-size: 18px;
   color: #8594AF;
@@ -4242,28 +5292,35 @@ label.error {
   position: absolute;
   left: 15px;
 }
+
 .checkbox-box.chk-four label span {
   font-family: 500;
   font-size: 14px;
   color: #000;
   margin-left: 25px;
 }
+
 .checkbox-box.chk-four label:before,
 .checkbox-box.chk-four label:after {
   display: none;
 }
-.checkbox-box.chk-four.chk-err input:checked ~ .chk-label {
+
+.checkbox-box.chk-four.chk-err input:checked~.chk-label {
   border: 1px solid var(--clr-red);
 }
-.checkbox-box.chk-four.chk-err input:checked ~ .chk-label i {
+
+.checkbox-box.chk-four.chk-err input:checked~.chk-label i {
   color: var(--clr-red);
 }
-.checkbox-box.chk-four input:checked ~ .chk-label {
+
+.checkbox-box.chk-four input:checked~.chk-label {
   border: 1px solid var(--clr-grn);
 }
-.checkbox-box.chk-four input:checked ~ .chk-label i {
+
+.checkbox-box.chk-four input:checked~.chk-label i {
   color: var(--clr-grn);
 }
+
 /* checkbox 4 end */
 /* checkbox 5 */
 .checkbox-box.check-five .chk-label {
@@ -4279,28 +5336,34 @@ label.error {
   justify-content: flex-start;
   align-items: center;
 }
+
 .checkbox-box.check-five .chk-label span {
   font-family: 500;
   font-size: 16px;
   color: #8594AF;
 }
+
 .checkbox-box.check-five .chk-label:before {
   border-radius: 100%;
   border: none;
 }
+
 .checkbox-box.check-five .chk-label:before,
 .checkbox-box.check-five .chk-label:after {
   left: inherit;
   right: -11px;
   top: -11px;
 }
-.checkbox-box.check-five input:checked ~ .chk-label {
+
+.checkbox-box.check-five input:checked~.chk-label {
   border: 1px solid #000;
 }
-.checkbox-box.check-five input:checked ~ .chk-label span {
+
+.checkbox-box.check-five input:checked~.chk-label span {
   color: #000000;
 }
-.checkbox-box.check-five input:checked ~ .chk-label::after {
+
+.checkbox-box.check-five input:checked~.chk-label::after {
   width: 22px;
   height: 22px;
   border-radius: 100%;
@@ -4315,6 +5378,7 @@ label.error {
   justify-content: center;
   align-items: center;
 }
+
 /* checkbox 5 end */
 /*==========================================================================
 => Modal
@@ -4325,6 +5389,7 @@ label.error {
   color: #000000;
   margin-bottom: 4px;
 }
+
 .modal-title {
   font-weight: 600;
   font-size: 26px;
@@ -4334,15 +5399,18 @@ label.error {
   border-bottom: 1px solid rgba(0, 63, 89, 0.1);
   padding-bottom: 10px;
 }
+
 .modal-para p {
   font-size: 16px;
   line-height: 1.6;
   color: #8793a2;
   margin-bottom: 8px;
 }
+
 .modal-para p:last-child {
   margin-bottom: 0;
 }
+
 .modal-cancel {
   cursor: pointer;
   position: absolute;
@@ -4354,6 +5422,7 @@ label.error {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .modal-cross {
   display: flex;
   font-size: 22px;
@@ -4363,13 +5432,16 @@ label.error {
   width: fit-content;
   cursor: pointer;
 }
+
 .modal-cross i {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .modal-cross:hover i {
   transform: rotate(90deg);
 }
+
 .modal-content {
   display: block;
   border: none;
@@ -4377,21 +5449,26 @@ label.error {
   padding: 24px;
   box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.1);
 }
+
 .window-1440 {
   max-width: 1440px;
   padding: 0 15px;
 }
+
 .window-990 {
   max-width: 990px;
   padding: 0 15px;
 }
+
 .window-500 {
   max-width: 500px;
   padding: 0 15px;
 }
+
 .static-cont {
   margin-bottom: 32px;
 }
+
 .static-cont li {
   font-size: 14px;
   color: #233037;
@@ -4399,9 +5476,11 @@ label.error {
   margin-bottom: 6px;
   position: relative;
 }
+
 .static-cont li p {
   margin-bottom: 10px;
 }
+
 .static-cont li:before {
   content: '';
   position: absolute;
@@ -4413,21 +5492,26 @@ label.error {
   border-radius: 50%;
   top: 7px;
 }
+
 .static-cont p {
   font-size: 14px;
   color: #233037;
   margin-bottom: 20px;
 }
+
 .modal-backdrop.show {
   opacity: .9;
 }
+
 .modal-backdrop {
   background-color: #fff;
 }
+
 .modal-cancel:hover {
   -webkit-transform: rotate(90deg);
   transform: rotate(90deg);
 }
+
 .ellipsis1 {
   white-space: normal;
   display: -webkit-box;
@@ -4435,6 +5519,7 @@ label.error {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
 .ellipsis2 {
   white-space: normal;
   display: -webkit-box;
@@ -4442,6 +5527,7 @@ label.error {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
 .ellipsis3 {
   white-space: normal;
   display: -webkit-box;
@@ -4449,6 +5535,7 @@ label.error {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
 .ellipsis4 {
   white-space: normal;
   display: -webkit-box;
@@ -4456,6 +5543,7 @@ label.error {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
 .flex-justify {
   display: -webkit-flex;
   display: -webkit-box;
@@ -4466,10 +5554,12 @@ label.error {
   justify-content: center;
   align-items: center;
 }
+
 .element-head {
   font-size: 40px;
   font-weight: bold;
 }
+
 /* content page */
 .content-hdn {
   font-weight: 700;
@@ -4478,9 +5568,11 @@ label.error {
   text-align: center;
   margin-bottom: 48px;
 }
+
 .content-body {
   margin-bottom: 80px;
 }
+
 .content-body img {
   height: 400px;
   width: 100%;
@@ -4489,6 +5581,7 @@ label.error {
   overflow: hidden;
   margin-bottom: 24px;
 }
+
 .content-body h1,
 .content-body h2,
 .content-body h3,
@@ -4499,6 +5592,7 @@ label.error {
   color: var(--clr-black);
   margin: 32px 0 16px;
 }
+
 .content-body h1:first-child,
 .content-body h2:first-child,
 .content-body h3:first-child,
@@ -4507,18 +5601,22 @@ label.error {
 .content-body h6:first-child {
   margin-top: 0;
 }
+
 .content-body p {
   font-size: 16px;
   line-height: 1.6;
   color: var(--clr-dgrey);
   margin-bottom: 16px;
 }
+
 .content-body a {
   color: var(--clr-blue);
 }
+
 .content-body a:hover {
   color: var(--clr-maroon);
 }
+
 .content-body blockquote {
   border-radius: 10px;
   background: var(--clr-lgrey);
@@ -4529,15 +5627,18 @@ label.error {
   gap: 16px;
   margin-bottom: 24px;
 }
+
 .content-body blockquote p {
   margin-bottom: 0;
 }
+
 .content-body ul {
   display: flex;
   flex-direction: column;
   gap: 16px;
   margin-bottom: 16px;
 }
+
 .content-body ul li {
   position: relative;
   margin-bottom: 14px;
@@ -4547,15 +5648,19 @@ label.error {
   color: var(--clr-dgrey);
   margin-bottom: 0;
 }
+
 .content-body ul li p {
   margin-bottom: 0;
 }
+
 .content-body ul li a {
   color: var(--clr-blue);
 }
+
 .content-body ul li a:hover {
   color: var(--clr-maroon);
 }
+
 .content-body ul li::before {
   content: '';
   position: absolute;
@@ -4567,20 +5672,24 @@ label.error {
   left: 0;
   background: var(--clr-dgrey);
 }
+
 .content-body ul li:last-child {
   margin-bottom: 0;
 }
+
 @media all and (max-width: 990px) {
   .content-hdn {
     font-size: 36px;
     margin-bottom: 40px;
   }
 }
+
 @media all and (max-width: 480px) {
   .content-hdn {
     font-size: 32px;
     margin-bottom: 32px;
   }
+
   .content-body h1,
   .content-body h2,
   .content-body h3,
@@ -4591,26 +5700,31 @@ label.error {
     margin: 32px 0 12px;
   }
 }
+
 /* content page end */
 .thankyou-contain {
   height: 100dvh;
   display: flex;
   align-items: center;
 }
+
 .thankyou-card {
   text-align: center;
   margin: auto;
   max-width: 480px;
 }
+
 .thankyou-img {
   width: calc(100% - 100px);
   margin: 0 auto 32px;
 }
+
 .thankyou-hdn {
   font-size: 48px;
   color: #202135;
   margin-bottom: 18px;
 }
+
 .thankyou-para p {
   color: #455a64;
   font-size: 18px;
@@ -4618,21 +5732,25 @@ label.error {
   line-height: 1.6;
   margin-bottom: 10px;
 }
+
 .thankyou-para p:last-child {
   margin-bottom: 0;
 }
+
 @media all and (max-width: 990px) {
   .thankyou-hdn {
     font-size: 42px;
     margin-bottom: 12px;
   }
 }
+
 @media all and (max-width: 480px) {
   .thankyou-hdn {
     font-size: 32px;
     margin-bottom: 8px;
   }
 }
+
 .error-wrap {
   height: calc(100dvh - var(--header-height));
   display: -webkit-flex;
@@ -4647,18 +5765,22 @@ label.error {
   gap: 30px;
   position: relative;
 }
+
 .error-sec {
   overflow: hidden;
   position: relative;
 }
+
 .error-img {
   width: 40vw;
   height: auto;
 }
+
 .ty-img {
   width: 11vw;
   height: auto;
 }
+
 .error-title {
   color: #FFF;
   text-align: center;
@@ -4668,11 +5790,13 @@ label.error {
   text-transform: capitalize;
   max-width: 447px;
 }
+
 @media all and (max-width: 1366px) {
   .ty-img {
     width: 30vw;
   }
 }
+
 /*==========================================================================
 => Accordion
 ==========================================================================*/
@@ -4690,6 +5814,7 @@ label.error {
   text-align: left;
   font-size: 24px;
 }
+
 .accordion::after,
 .accordion:before {
   content: '';
@@ -4701,46 +5826,57 @@ label.error {
   right: 36px;
   top: 50%;
 }
+
 .accordion::before {
   transform: rotate(90deg);
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .panel {
   display: none;
   padding: 0 30px 32px 36px;
 }
+
 .panel p {
   font-size: 16px;
   line-height: 1.9;
   color: #FFF;
 }
+
 .acc-container {
   max-width: 1065px;
   width: 100%;
   margin: 50px auto;
 }
+
 .acc-item {
   margin-bottom: 30px;
   border-radius: 24px;
   overflow: hidden;
   background: var(--button-fill);
 }
+
 .acc-item p {
   margin-bottom: 20px;
 }
+
 .acc-item p:last-child {
   margin-bottom: 0;
 }
+
 .acc-item:last-child {
   margin-bottom: 0;
 }
+
 .acc-item.active .accordion {
   padding: 32px 70px 16px 36px;
 }
+
 .acc-item.active .accordion::before {
   transform: rotate(180deg);
 }
+
 /*==========================================================================
 => Multiple Tab
 ==========================================================================*/
@@ -4754,6 +5890,7 @@ label.error {
   justify-content: center;
   align-items: center;
 }
+
 .tabs ul {
   display: flex;
   align-items: center;
@@ -4761,6 +5898,7 @@ label.error {
   width: fit-content;
   position: relative;
 }
+
 .tabs ul li {
   color: #565656;
   font-size: 14px;
@@ -4773,9 +5911,11 @@ label.error {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .tabs ul li.active {
   color: var(--clr-black);
 }
+
 .indicator {
   width: 0;
   height: 1px;
@@ -4785,24 +5925,29 @@ label.error {
   transition: all 0.4s ease-in-out;
   -webkit-transition: all 0.4s ease-in-out;
 }
+
 .comm-tab-wrap {
   width: 100%;
   margin: 50px auto;
 }
+
 .comm-tab-wrap ul.tabs {
   width: 100%;
   justify-content: center;
 }
+
 .comm-tab-wrap ul.tabs li {
   width: 100%;
   text-align: center;
   max-width: 270px;
   flex: 1;
 }
+
 .comm-tab-wrap .tab_container {
   max-width: 1060px;
   margin: 0 auto;
 }
+
 .tab_content {
   opacity: 0;
   visibility: hidden;
@@ -4810,179 +5955,226 @@ label.error {
   transition: all 0.3s ease-in-out;
   -webkit-transition: all 0.3s ease-in-out;
 }
+
 .tab_content.active {
   opacity: 1;
   visibility: visible;
   display: block;
 }
+
 .comm-tab-box {
   width: 100%;
   margin-bottom: 60px;
 }
+
 /* Most common */
 .ml0 {
   margin-left: 0px !important;
 }
+
 .mr0 {
   margin-right: 0px !important;
 }
+
 .mt0 {
   margin-top: 0px !important;
 }
+
 .mb0 {
   margin-bottom: 0px !important;
 }
+
 .pl0 {
   padding-left: 0 !important;
 }
+
 .pr0 {
   padding-right: 0 !important;
 }
+
 .pt0 {
   padding-top: 0 !important;
 }
+
 .pb0 {
   padding-bottom: 0 !important;
 }
+
 .over-visible {
   overflow: visible;
 }
+
 .over-hidden {
   overflow: hidden;
 }
+
 .swiper-slide {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .swiper-fitw .swiper-wrapper {
   transition-timing-function: linear;
 }
+
 .swiper-fitw .swiper-slide {
   width: fit-content;
 }
+
 .swiper-op .swiper-slide {
   opacity: 0.5;
   transform: scale(0.9);
 }
+
 .swiper-op .swiper-slide-active {
   opacity: 1;
   transform: scale(1);
 }
+
 .swiper-height .swiper-slide {
   height: auto;
 }
-.swiper-height .swiper-slide > div {
+
+.swiper-height .swiper-slide>div {
   height: 100%;
 }
+
 .fw-400 {
   font-weight: 400 !important;
 }
+
 .fw-500 {
   font-weight: 500 !important;
 }
+
 .fw-600 {
   font-weight: 600 !important;
 }
+
 .font16r {
   color: var(--clr-black);
   font-size: var(--fs16);
   line-height: 1.6;
   letter-spacing: 0.54px;
 }
+
 .font18r {
   color: var(--clr-black);
   font-size: var(--fs18);
   line-height: 1.6;
   letter-spacing: 0.54px;
 }
+
 .font22r {
   color: var(--clr-black);
   font-size: var(--fs22);
   line-height: 1.6;
   letter-spacing: 0.54px;
 }
+
 .font24r {
   color: var(--clr-black);
   font-size: var(--fs24);
   line-height: 1.6;
   letter-spacing: 0.54px;
 }
+
 .font30r {
   color: var(--clr-black);
   font-size: var(--fs30);
   line-height: 1.4;
   letter-spacing: 0.54px;
 }
+
 .font36r {
   color: var(--clr-black);
   font-size: var(--fs36);
   line-height: 1.3;
 }
+
 .font48r {
   color: var(--clr-black);
   font-size: var(--fs48);
   line-height: 1.2;
 }
+
 .font72r {
   color: var(--clr-black);
   font-size: var(--fs72);
   line-height: 1;
 }
+
 .t-cen {
   text-align: center;
 }
+
 .tt-uc {
   text-transform: uppercase;
 }
+
 .t-ul {
   text-decoration: underline;
 }
+
 .txt-white {
   color: var(--clr-white) !important;
 }
+
 .txt-black {
   color: var(--clr-black) !important;
 }
+
 .txt-grey {
   color: var(--clr-grey) !important;
 }
+
 .txt-grey p,
 .txt-grey ul li {
   color: var(--clr-grey) !important;
 }
+
 .txt-dgrey {
   color: var(--clr-dgrey) !important;
 }
+
 .txt-dgrey p,
 .txt-dgrey ul li {
   color: var(--clr-dgrey) !important;
 }
+
 .txt-blue {
   color: var(--clr-blue) !important;
 }
+
 .bg-blue {
   background: var(--clr-blue) !important;
 }
+
 .bg-ligblue {
   background: var(--clr-ligBlue) !important;
 }
+
 .comm-cont {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
+
 .comm-cont p {
   color: var(--clr-black);
   font-size: var(--fs18);
 }
+
 .comm-cont ul ul {
   margin-top: 16px;
 }
+
 .comm-cont ul ul li::before {
   border-radius: 0;
   width: 8px;
   height: 2px;
 }
+
 .comm-cont ul li {
   position: relative;
   margin-bottom: 14px;
@@ -4990,6 +6182,7 @@ label.error {
   color: var(--clr-black);
   font-size: var(--fs18);
 }
+
 .comm-cont ul li::before {
   content: "";
   position: absolute;
@@ -5001,16 +6194,20 @@ label.error {
   left: 0;
   background: var(--clr-green);
 }
+
 .comm-cont ul li:last-child {
   margin-bottom: 0;
 }
+
 .comm-btn-flex {
   display: flex;
   gap: 16px;
 }
+
 .comm-btn-flex .comm-nav-icon:first-child i {
   rotate: 180deg;
 }
+
 .comm-nav-icon {
   display: flex;
   align-items: center;
@@ -5023,35 +6220,43 @@ label.error {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .comm-nav-icon:hover {
   background: var(--clr-black);
 }
+
 .comm-nav-icon:hover i {
   color: var(--clr-white);
 }
+
 .comm-nav-icon i {
   color: var(--clr-black);
   font-size: 12px;
 }
+
 .comm-nav-icon.swiper-button-disabled {
   opacity: 0.2;
   pointer-events: none;
 }
+
 .comm-nav {
   cursor: pointer;
   width: 48px;
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .comm-nav img {
   width: 100%;
   height: 100%;
   object-fit: contain;
 }
+
 .comm-nav.swiper-button-disabled {
   opacity: 0.2;
   pointer-events: none;
 }
+
 .anim-text div {
   background: linear-gradient(to right, var(--clr-white) 50%, var(--clr-grey) 50%);
   background-size: 200% 100%;
@@ -5061,6 +6266,7 @@ label.error {
   -webkit-background-clip: text;
   opacity: 0.3;
 }
+
 .comm-video-box {
   height: 0;
   padding-top: 65%;
@@ -5069,6 +6275,7 @@ label.error {
   border-radius: 20px;
   position: relative;
 }
+
 .comm-video-box img {
   position: absolute;
   left: 0;
@@ -5077,14 +6284,17 @@ label.error {
   height: 100%;
   object-fit: cover;
 }
+
 .comm-pagination {
   margin-top: 60px;
 }
+
 .comm-pagination ul {
   display: flex;
   justify-content: center;
   gap: 16px;
 }
+
 .comm-pagination li {
   font-size: var(--fs24);
   font-weight: 600;
@@ -5103,6 +6313,7 @@ label.error {
   justify-content: center;
   align-items: center;
 }
+
 .comm-pagination li span {
   display: -webkit-flex;
   display: -webkit-box;
@@ -5115,29 +6326,35 @@ label.error {
   width: 100%;
   height: 100%;
 }
+
 .comm-pagination li a,
 .comm-pagination li span {
   color: var(--clr-black);
 }
+
 .comm-pagination li .next span,
 .comm-pagination li .prev span {
   color: var(--clr-maroon);
 }
+
 .comm-pagination li .current {
   background: var(--clr-maroon);
   color: var(--clr-white);
 }
+
 /* Most common end */
 :root {
   --header-height: 80px;
   --header-scroll-height: 70px;
 }
+
 html,
 body {
   width: 100%;
   height: 100vh;
   overflow: hidden;
 }
+
 .main-wrap {
   width: 100%;
   position: relative;
@@ -5145,17 +6362,20 @@ body {
   display: flex;
   justify-content: center;
 }
+
 .sky-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
 }
+
 .sky-bg img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
+
 .ps {
   position: absolute;
   bottom: 0;
@@ -5164,10 +6384,12 @@ body {
   z-index: 1;
   pointer-events: none;
 }
+
 .ps img {
   width: 100%;
   object-fit: cover;
 }
+
 .balls-wrap {
   position: absolute;
   width: 80%;
@@ -5176,12 +6398,14 @@ body {
   justify-content: center;
   height: 100%;
 }
+
 .ball-ring {
   width: 100%;
   aspect-ratio: 1;
   border-radius: 50%;
   position: absolute;
 }
+
 .ball-chain {
   position: absolute;
   width: 100%;
@@ -5191,6 +6415,7 @@ body {
   justify-content: center;
   bottom: 0;
 }
+
 .ball {
   width: 90px;
   height: 90px;
@@ -5199,51 +6424,64 @@ body {
   overflow: hidden;
   position: absolute;
 }
+
 .ball1 {
   top: 0;
 }
+
 .ball2 {
   top: 8%;
   left: 70%;
 }
+
 .ball3 {
   top: 8%;
   left: 21%;
 }
+
 .ball4 {
   top: 23%;
   left: 7%;
 }
+
 .ball5 {
   top: 25%;
   left: 85%;
 }
+
 .ball6 {
   top: 43%;
   left: 1%;
 }
+
 .ball7 {
   top: 50%;
   left: 90%;
 }
+
 .ball8 {
   top: 60%;
   left: 2.5%;
 }
+
 .ball9 {
   top: 60%;
   left: 89%;
 }
+
 .ball circle {
   transition: 0.5s;
 }
+
 .ball.active circle {
   r: 100;
 }
+
 /* header */
 :root {
   --menuWidth: 300px;
 }
+
 #header {
   position: fixed;
   top: 0;
@@ -5251,14 +6489,17 @@ body {
   width: 100%;
   z-index: 999;
 }
+
 .head-right {
   display: flex;
 }
+
 .logo {
   display: inline-block;
   vertical-align: middle;
   width: 170px;
 }
+
 .header-box .container {
   display: -webkit-flex;
   display: -webkit-box;
@@ -5271,10 +6512,12 @@ body {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .drop {
   position: relative;
 }
-.drop > a:after {
+
+.drop>a:after {
   content: "";
   margin-left: 10px;
   width: 12px;
@@ -5284,6 +6527,7 @@ body {
   vertical-align: middle;
   transition: 0.3s;
 }
+
 .drop ul {
   position: absolute;
   background: #fff;
@@ -5299,41 +6543,51 @@ body {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .drop ul li {
   padding: 0;
 }
+
 .drop ul li:last-of-type {
   border-bottom: 0;
 }
+
 .drop ul li a {
   display: block;
   font-size: 14px;
   padding: 8px 15px;
   border-radius: 5px;
 }
+
 .drop ul li a:hover {
   background: #eee;
   color: #000;
 }
+
 .drop:hover ul {
   opacity: 1;
   visibility: visible;
 }
-.drop:hover > a:after {
+
+.drop:hover>a:after {
   transform: rotate(180deg);
   transition: 0.3s;
 }
+
 .header-wrap {
   display: flex;
 }
+
 .header-box {
   display: flex;
   height: var(--header-height);
 }
+
 .menuBtn {
   display: flex;
   align-items: center;
 }
+
 .header-list {
   display: -webkit-flex;
   display: -webkit-box;
@@ -5344,33 +6598,41 @@ body {
   justify-content: flex-start;
   align-items: center;
 }
+
 .header-list li {
   padding: 7px 24px;
 }
+
 .header-list li a {
   font-size: 18px;
   color: var(--dark);
   font-weight: 500;
 }
+
 .header-list li a:hover {
   color: var(--secClr);
 }
+
 .fixHeader {
   background-color: #ffffff;
   box-shadow: 0px 0px 20px rgba(19, 28, 162, 0.1);
 }
+
 .fixHeader .header-box .container {
   height: var(--header-scroll-height);
 }
+
 .menuBtn .button {
   margin-left: 20px;
   margin-right: 40px;
 }
+
 /* side menu */
 .menu {
   display: none;
   position: relative;
 }
+
 /* side menu */
 .menu {
   display: none;
@@ -5378,6 +6640,7 @@ body {
   margin-left: 16px;
   z-index: 2;
 }
+
 .menuOverlay {
   width: 100%;
   height: 100%;
@@ -5392,9 +6655,11 @@ body {
   transition: all 0.5s ease-in-out;
   -webkit-transition: all 0.5s ease-in-out;
 }
-.mob-navigation li.nav-dropdown-open > ul {
+
+.mob-navigation li.nav-dropdown-open>ul {
   display: block;
 }
+
 .nav-wrapper {
   position: fixed;
   width: 300px;
@@ -5410,10 +6675,12 @@ body {
   font-size: 14px;
   display: none;
 }
+
 .nav-wrapper.show-menu {
   -webkit-transform: none;
   transform: none;
 }
+
 .js-nav-toggle {
   width: 40px;
   height: 40px;
@@ -5428,6 +6695,7 @@ body {
   transition: all 0.2s ease-in-out;
   -webkit-transition: all 0.2s ease-in-out;
 }
+
 .js-nav-toggle span {
   position: relative;
   background-color: #000;
@@ -5439,6 +6707,7 @@ body {
   -webkit-transition-delay: 0.3s;
   transition-delay: 0.3s;
 }
+
 .js-nav-toggle span:before,
 .js-nav-toggle span:after {
   content: "";
@@ -5453,31 +6722,39 @@ body {
   -webkit-transition: all 0.3s 0.3s;
   transition: all 0.3s 0.3s;
 }
+
 .js-nav-toggle span:before {
   margin-top: 5px;
 }
+
 .show-menu .js-nav-toggle {
   z-index: 99999;
 }
+
 .show-menu .js-nav-toggle span:before,
 .show-menu .js-nav-toggle span:after {
   background: #fff;
 }
+
 .show-menu .js-nav-toggle span {
   background-color: transparent;
 }
+
 .show-menu .js-nav-toggle span:before {
   -webkit-transform: rotate(-45deg);
   transform: rotate(-45deg);
 }
+
 .show-menu .js-nav-toggle span:after {
   -webkit-transform: rotate(45deg);
   transform: rotate(45deg);
 }
+
 .show-menu .js-nav-toggle span:before,
 .show-menu .js-nav-toggle span:after {
   margin-top: 0;
 }
+
 .mob-navigation {
   position: absolute;
   left: 0;
@@ -5489,6 +6766,7 @@ body {
   box-shadow: 0 0 5px 0.2px rgba(255, 255, 255, 0.3);
   background-color: #333;
 }
+
 .mob-navigation .nav-toggle {
   position: absolute;
   top: 0;
@@ -5502,16 +6780,20 @@ body {
   -webkit-transition: backgroun-color 0.2s;
   transition: backgroun-color 0.2s;
 }
+
 .mob-navigation .nav-toggle:hover {
   background-color: transparent;
 }
+
 .mob-navigation .nav-toggle.back-visible .nav-back {
   opacity: 1;
 }
+
 .mob-navigation .nav-toggle.back-visible .nav-title {
   -webkit-transform: translateX(30px);
   transform: translateX(30px);
 }
+
 .mob-navigation .nav-title {
   position: absolute;
   left: 0;
@@ -5524,6 +6806,7 @@ body {
   transition: transform 0.3s, -webkit-transform 0.3s;
   color: rgba(255, 255, 255, 0.5);
 }
+
 .mob-navigation .nav-back {
   display: inline-block;
   position: relative;
@@ -5537,12 +6820,14 @@ body {
   transition: opacity 0.2s;
   top: 8px;
 }
+
 .mob-navigation .nav-back:before,
 .mob-navigation .nav-back:after {
   content: "";
   position: absolute;
   top: 50%;
 }
+
 .mob-navigation .nav-back:before {
   left: 40%;
   width: 9px;
@@ -5553,6 +6838,7 @@ body {
   -webkit-transform: translate(-50%, -50%) rotateZ(-45deg);
   transform: translate(-50%, -50%) rotateZ(-45deg);
 }
+
 .mob-navigation .nav-back:after {
   left: 28%;
   width: 15px;
@@ -5560,6 +6846,7 @@ body {
   background-color: currentcolor;
   margin-top: -1px;
 }
+
 .mob-navigation a {
   display: block;
   position: relative;
@@ -5571,10 +6858,12 @@ body {
   transition: color 0.15s, background-color 0.15s;
   font-size: 16px;
 }
+
 .mob-navigation a:hover {
   color: #aaa;
   background-color: var(--nblue);
 }
+
 .mob-navigation ul {
   list-style: none;
   padding: 80px 0 0;
@@ -5589,17 +6878,20 @@ body {
   height: 100%;
   width: 100%;
 }
+
 .mob-navigation ul ul {
   display: none;
   left: 100%;
 }
-.mob-navigation li.has-dropdown > a {
+
+.mob-navigation li.has-dropdown>a {
   padding-right: 2.5em;
   white-space: nowrap;
   text-overflow: ellipsis;
   overflow: hidden;
 }
-.mob-navigation li.has-dropdown > a:after {
+
+.mob-navigation li.has-dropdown>a:after {
   content: "";
   position: absolute;
   top: 50%;
@@ -5618,58 +6910,73 @@ body {
   -webkit-transform-origin: 100%;
   transform-origin: 100%;
 }
-.mob-navigation li.nav-dropdown-open > ul {
+
+.mob-navigation li.nav-dropdown-open>ul {
   display: block;
 }
+
 @media all and (max-width: 990px) {
   .navigation {
     display: none;
   }
+
   .nav-wrapper {
     display: block;
   }
+
   .header-list {
     display: none;
   }
+
   .menu {
     display: flex;
     align-items: center;
     justify-content: center;
   }
 }
+
 @media all and (max-width: 480px) {
   .logo {
     width: 90px;
   }
 }
+
 @media all and (max-width: 1440px) {
   .container {
     max-width: 1280px;
   }
+
   .container.container-md {
     max-width: 1170px;
   }
 }
+
 @media all and (max-width: 1200px) {
   .container {
     max-width: 1170px;
   }
+
   .container.container-md {
     max-width: 990px;
   }
 }
+
 @media all and (max-width: 990px) {
   .container {
     max-width: 800px;
   }
+
   .container.container-md {
     max-width: 768px;
   }
 }
+
 @media all and (max-width: 768px) {
+
   .container,
   .container.container-md {
     max-width: 100%;
   }
 }
+
 /*# sourceMappingURL=main.css.map */
