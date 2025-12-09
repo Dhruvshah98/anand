@@ -1,16 +1,27 @@
 <!DOCTYPE html>
 <html>
+    <head>
+        <title>Bhakto Live Page</title>
 
-<head>
-    <title>Bhakto Live Page</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js"></script>
+        <style>
+            .sky-bg {
+                position: absolute;
+            }
+        </style>
+    </head>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.10.2/lottie.min.js"></script>
-</head>
+    <body>
+        <div class="main-wrap">
+            <div class="sky-bg">
+                <img src="./img/sky.png" alt="" />
+            </div>
+            <div class="ps">
+                <div id="lottieContainer" style="width: 100%; height: 100vh"></div>
+            </div>
+        </div>
+        <div id="lottieContainer" style="width: 100%; height: 100vh"></div>
 
-<body>
-    <div id="lottieContainer" style="width:100%; height:100vh;"></div>
-
-    <script type="module" src="./js/bhakto.js"></script>
-</body>
-
+        <script type="module" src="./js/bhakto.js"></script>
+    </body>
 </html>

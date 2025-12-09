@@ -1,45 +1,67 @@
-// import { db } from "./firebase-config.js";
-// import { ref, set } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-database.js";
-
-// const SECRET_KEY = "anandparv2025";
-// var partNumber = 0;
-
-// function sendInteraction() {
-//     ++partNumber;
-//     set(ref(db, "event/currentInteraction"), {
-//         part: partNumber,
-//         key: SECRET_KEY,
-//         timestamp: Date.now()
-//     });
-// }
-
-// // expose function to global window scope
-// window.sendInteraction = sendInteraction;
-
 import { db } from "./firebase-config.js";
 import { ref, get, set } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-database.js";
 
-const SECRET_KEY = "anandparv2025"; // same as firebase rules
+const SECRET_KEY = "anandparv2025"; // MUST match Firebase rules
+
+// Segment ranges for 878 frames
+const segments = [
+    [0, 97],
+    [97, 195],
+    [195, 293],
+    [293, 391],
+    [391, 489],
+    [489, 587],
+    [587, 685],
+    [685, 783],
+    [783, 878],
+];
+
+// RESET on page load
+resetSegmentOnLoad();
+
+async function resetSegmentOnLoad() {
+    const segRef = ref(db, "event/currentSegment");
+    await set(segRef, {
+        segment: -1,
+        key: SECRET_KEY,
+        timestamp: Date.now(),
+    });
+    console.log("Segment reset to -1");
+}
 
 async function nextSegment() {
     const segRef = ref(db, "event/currentSegment");
 
-    // read existing segment
     const snap = await get(segRef);
     let current = snap.exists() ? snap.val().segment : -1;
 
-    // stop at last part
     if (current >= 8) return;
 
-    // increment
     const next = current + 1;
 
-    // write to Firebase
     set(segRef, {
         segment: next,
         key: SECRET_KEY,
-        timestamp: Date.now()
+        timestamp: Date.now(),
     });
+
+    const seg = next;
+
+    if (seg < 0 || seg >= segments.length) return;
+
+    const [start, end] = segments[seg];
+
+    // Smooth segment playback
+    anim.playSegments([start, end], true);
 }
 
 window.nextSegment = nextSegment;
+
+// load full animation
+const anim = lottie.loadAnimation({
+    container: document.getElementById("lottieContainer"),
+    renderer: "svg",
+    loop: false,
+    autoplay: false,
+    path: "sutra.json", // your full Lottie file
+});

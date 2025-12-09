@@ -54,7 +54,7 @@ const segments = [
     [489, 587],
     [587, 685],
     [685, 783],
-    [783, 878]
+    [783, 878],
 ];
 
 // load full animation
@@ -63,7 +63,7 @@ const anim = lottie.loadAnimation({
     renderer: "svg",
     loop: false,
     autoplay: false,
-    path: "sutra.json" // your full Lottie file
+    path: "sutra.json", // your full Lottie file
 });
 
 onValue(ref(db, "event/currentSegment"), (snap) => {
