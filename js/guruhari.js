@@ -5,15 +5,16 @@ const SECRET_KEY = "anandparv2025"; // MUST match Firebase rules
 
 // Segment ranges for 878 frames
 const segments = [
-    [0, 97],
-    [97, 195],
-    [195, 293],
-    [293, 391],
-    [391, 489],
-    [489, 587],
-    [587, 685],
-    [685, 783],
-    [783, 878],
+    [0, 60],
+    [60, 175],
+    [175, 270],
+    [270, 360],
+    [360, 450],
+    [450, 550],
+    [550, 650],
+    [650, 750],
+    [750, 850],
+    [850, 1026],
 ];
 
 // RESET on page load
@@ -35,7 +36,7 @@ async function nextSegment() {
     const snap = await get(segRef);
     let current = snap.exists() ? snap.val().segment : -1;
 
-    if (current >= 8) return;
+    if (current >= 9) return;
 
     const next = current + 1;
 
@@ -65,3 +66,9 @@ const anim = lottie.loadAnimation({
     autoplay: false,
     path: "sutra.json", // your full Lottie file
 });
+setTimeout(() => {
+
+    console.log(
+        anim.totalFrames
+    );
+}, 1000);

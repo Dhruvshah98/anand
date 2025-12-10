@@ -6384,6 +6384,10 @@ body {
   z-index: 1;
 }
 
+.ps button {
+  width: 100%;
+}
+
 .ps img {
   width: 100%;
   object-fit: cover;
