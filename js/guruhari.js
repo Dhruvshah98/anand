@@ -97,9 +97,4 @@ const anim = lottie.loadAnimation({
     // path: "sutra.json",
     path: "https://lottie.host/eb1358c4-a408-477b-9235-d3dc1939dfa8/2tC97y3WOy.json"
 });
-setTimeout(() => {
-
-    console.log(
-        anim.totalFrames
-    );
-}, 1000);
+anim.setSpeed(1.8)
