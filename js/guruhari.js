@@ -29,14 +29,38 @@ async function resetSegmentOnLoad() {
     });
     console.log("Segment reset to -1");
 }
+let isAnimating = false;
+// async function nextSegment() {
+//     const segRef = ref(db, "event/currentSegment");
+//     const snap = await get(segRef);
+//     let current = snap.exists() ? snap.val().segment : -1;
+//     if (current >= 9) return;
+//     const next = current + 1;
+//     set(segRef, {
+//         segment: next,
+//         key: SECRET_KEY,
+//         timestamp: Date.now(),
+//     });
+//     const seg = next;
+//     if (seg < 0 || seg >= segments.length) return;
+//     const [start, end] = segments[seg];
+//     anim.playSegments([start, end], true);
+// }
+
 
 async function nextSegment() {
+    if (isAnimating) return;   // ⛔ block click if animation running
+    isAnimating = true;        // 🔒 lock
+
     const segRef = ref(db, "event/currentSegment");
 
     const snap = await get(segRef);
     let current = snap.exists() ? snap.val().segment : -1;
 
-    if (current >= 9) return;
+    if (current >= 9) {
+        isAnimating = false;   // unlock even if no more segments
+        return;
+    }
 
     const next = current + 1;
 
@@ -46,14 +70,20 @@ async function nextSegment() {
         timestamp: Date.now(),
     });
 
-    const seg = next;
+    if (next < 0 || next >= segments.length) {
+        isAnimating = false;
+        return;
+    }
 
-    if (seg < 0 || seg >= segments.length) return;
+    const [start, end] = segments[next];
 
-    const [start, end] = segments[seg];
-
-    // Smooth segment playback
+    // Play animation segment
     anim.playSegments([start, end], true);
+
+    // 🔓 Re-enable click only when animation finishes
+    anim.addEventListener("complete", () => {
+        isAnimating = false;
+    });
 }
 
 window.nextSegment = nextSegment;
@@ -61,10 +91,11 @@ window.nextSegment = nextSegment;
 // load full animation
 const anim = lottie.loadAnimation({
     container: document.getElementById("lottieContainer"),
-    renderer: "svg",
+    renderer: "canvas",
     loop: false,
     autoplay: false,
-    path: "sutra.json", // your full Lottie file
+    // path: "sutra.json",
+    path: "https://lottie.host/eb1358c4-a408-477b-9235-d3dc1939dfa8/2tC97y3WOy.json"
 });
 setTimeout(() => {
 

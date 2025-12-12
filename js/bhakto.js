@@ -60,10 +60,11 @@ const segments = [
 // load full animation
 const anim = lottie.loadAnimation({
     container: document.getElementById("lottieContainer"),
-    renderer: "svg",
+    renderer: "canvas",
     loop: false,
     autoplay: false,
-    path: "sutra.json", // your full Lottie file
+    // path: "sutra-phone.json", 
+    path: "https://lottie.host/7b518bc0-f659-4ba1-a0e4-05bcf2d9e321/N2x8jlyOUA.json"
 });
 
 onValue(ref(db, "event/currentSegment"), (snap) => {
